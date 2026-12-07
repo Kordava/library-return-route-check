@@ -1,0 +1,9 @@
+{
+  "entry": "inspect",
+  "stages": [
+    {"name": "inspect", "next": ["shelve", "repair"]},
+    {"name": "shelve", "next": ["on-shelf"]},
+    {"name": "repair", "next": ["in-repair"]}
+  ],
+  "outcomes": ["on-shelf", "in-repair"]
+}
